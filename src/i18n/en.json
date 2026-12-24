@@ -628,7 +628,7 @@
     ],
     "independentNote": {
       "tag": "Independent guide",
-      "text": "This site is an independent, non-commercial visitor guide to Pai Canyon. It is not run by the site operator or any government body, and details such as fees and facilities can change — please confirm on the spot before you travel."
+      "text": "This site is an independent visitor guide to Pai Canyon. It is not run by the site operator or any government body, and details such as fees and facilities can change — please confirm on the spot before you travel."
     }
   },
   "food": {
@@ -714,7 +714,7 @@
     "sourceTag": "Google Maps user reviews",
     "ratingSourceNote": "Rating and review count updated from the Google Maps listing · November 12, 2026 ·",
     "ratingSourceLink": "View all reviews on Google Maps ↗",
-    "declaration": "As a non-profit educational site we present both the highlights and the cautions, straight.",
+    "declaration": "As an independent educational site we present both the highlights and the cautions, straight.",
     "featured": [
       {
         "text": "The sunset here is unreal — the whole canyon glows red and the valley goes quiet. A highlight of Pai.",
@@ -757,9 +757,9 @@
   "footer": {
     "brand": {
       "name": "Pai Canyon",
-      "tagline": "A non-profit educational travel guide"
+      "tagline": "An independent educational travel guide"
     },
-    "about": "This site is built to share the history and landscape of Pai Canyon with no commercial interest.",
+    "about": "This site is built to share the history and landscape of Pai Canyon.",
     "navTitle": "Menu",
     "navItems": [
       {
@@ -813,7 +813,7 @@
   "sources": {
     "label": "Sources",
     "heading": "Sources & Image Credits",
-    "intro": "This site is a non-profit educational project. Place, geology and history information is compiled from public sources; photos are used for illustration with credit to their authors where known. If anything is missing or wrong, let us know.",
+    "intro": "This site is an independent educational project. Place, geology and history information is compiled from public sources; photos are used for illustration with credit to their authors where known. If anything is missing or wrong, let us know.",
     "photoTitle": "Photo Licences",
     "photoItems": [
       {
@@ -842,7 +842,7 @@
       "title": "Privacy Policy",
       "updated": "Last updated: November 12, 2026",
       "sections": [
-        {"h":"Scope and independent status","p":"This policy applies to the Chinese, English and Thai pages of paicanyon.com. This volunteer-maintained, nonprofit travel guide is not affiliated with the Thai government, site managers or Google."},
+        {"h":"Scope and independent status","p":"This policy applies to the Chinese, English and Thai pages of paicanyon.com. This volunteer-maintained independent travel guide is not affiliated with the Thai government, site managers or Google."},
         {"h":"Information you provide","p":"We do not offer accounts, payments or ticket bookings. If you email us, we receive the address, message and attachments you choose to send, solely to answer questions and address corrections or photo-credit requests. Please avoid sending identity documents or sensitive personal information."},
         {"h":"Automatically processed visit data","p":"Browsers, hosting and security providers may process IP addresses, access times, browser types, requested paths and error logs to deliver pages, troubleshoot and prevent abuse. We use Google Analytics to measure visits and page usage; this may involve first-party analytics cookies, browser/device details and approximate location."},
         {"h":"Cookies and browser storage","p":"Google Analytics may use analytics cookies such as _ga to distinguish sessions. The weather widget may temporarily cache weather results and refresh times in localStorage to reduce repeat requests. You can remove cookies and site data in your browser settings; see the Cookie Settings page for details."},
@@ -857,7 +857,7 @@
       "title": "Terms of Use",
       "updated": "Last updated: November 12, 2026",
       "sections": [
-        {"h":"Purpose and independent status","p":"Pai Canyon Guide is an independent nonprofit visitor information project, not the official website of the site operator, a government agency, Google or a tourism merchant. We do not sell tickets or take reservations for the attraction."},
+        {"h":"Purpose and independent status","p":"Pai Canyon Guide is an independent visitor information project, not the official website of the site operator, a government agency, Google or a tourism merchant. We do not sell tickets or take reservations for the attraction."},
         {"h":"Accuracy and updates","p":"We strive to maintain public-source information about places, routes, fees, hours and transport. On-site operations, weather, roads and rules may change. Verify details with the managing authority, the specific Google Maps place listing and signs at the location before visiting."},
         {"h":"Travel and outdoor risks","p":"Some Pai Canyon ridges are narrow with steep drops, slippery ground after rain and sections without railings. Visitors must assess weather, equipment, health and ability, supervise children and obey local warnings. This guide is not a substitute for a qualified guide or emergency instructions."},
         {"h":"Text, photographs and credits","p":"Original writing and presentation are protected by applicable rights. Third-party photographs remain the property of their photographers or owners. Quote our writing with attribution and context; use photographs only under their respective source terms. Contact us about photo credits or corrections."},
@@ -1146,7 +1146,7 @@
     "label": "Facilities",
     "heading": "Visitor Services & Facilities Around Pai Canyon",
     "lead": "A practical, neutral overview of the kinds of services you can expect near the canyon and in the surrounding district, so you know what to carry and what to buy before you set off.",
-    "neutralNote": "This section describes categories of services only. As a non-commercial educational project we do not name, rank or recommend individual businesses, and we have no commercial relationship with any operator.",
+    "neutralNote": "This section describes categories of services only. We do not name, rank or recommend individual businesses in this section.",
     "items": [
       {
         "emoji": "🚻",
